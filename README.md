@@ -124,12 +124,12 @@ An end-to-end computer vision system that classifies waste images and provides r
 
 | Category | Technologies |
 |---|---|
-| **Programming Languages** | Java, Python, JavaScript, TypeScript, PHP, C, C++, SQL |
-| **Frontend Development** | React, Next.js, Tailwind CSS, Bootstrap, HTML, CSS, shadcn/ui |
-| **Mobile Development** | React Native, Expo, Flutter, EAS (builds & over-the-air updates) |
-| **Backend Development** | FastAPI, NestJS, Hibernate, REST APIs, Prisma, Supabase (Auth, Row-Level Security) |
-| **Databases** | MySQL, PostgreSQL, SQLite, Supabase |
-| **Artificial Intelligence / ML** | TensorFlow, PyTorch, Computer Vision, Deep Learning, Streamlit, RAG |
+| **Programming Languages** | Java, Python, JavaScript, TypeScript, PHP |
+| **Frontend Development** | React, Next.js, Tailwind CSS, Bootstrap, HTML, CSS |
+| **Mobile Development** | React Native, Expo, EAS (builds & over-the-air updates) |
+| **Backend Development** | FastAPI, REST APIs, Supabase (Auth, Row-Level Security) |
+| **Databases** | MySQL, PostgreSQL, Supabase |
+| **Artificial Intelligence / ML** | TensorFlow, Computer Vision, Streamlit, LLM integration |
 | **Software Engineering** | Object-Oriented Programming (OOP), Design Patterns, Software Architecture, Offline-first Sync |
 | **System Design & Modeling** | UML, System Design, Software Modeling |
 
